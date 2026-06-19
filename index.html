@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A cinematic scene prompt generator tool highlighting scenic elements for AI image synthesis.">
+    <title>Cinematic Scene Prompt Generator</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #ffffff;
+            --container-bg: #1e1e1e;
+            --accent-color: #f39c12;
+            --border-color: #333333;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            padding: 2rem; 
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .prompt-container { 
+            background-color: var(--container-bg); 
+            padding: 1.5rem; 
+            border-radius: 8px; 
+            border: 1px solid var(--border-color); 
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        h1 { 
+            color: var(--accent-color); 
+            text-align: center;
+        }
+
+        .prompt-text {
+            font-size: 1.1rem;
+            padding: 1rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Cinematic Scene Prompt Generator</h1>
+        <section class="prompt-container" aria-labelledby="prompt-heading">
+            <h2 id="prompt-heading" class="sr-only" style="display: none;">Generated Scene Prompt</h2>
+            <p class="prompt-text" aria-live="polite" role="status">
+                Epic cinematic scene combining a world-famous white marble monument at dawn, 
+                sacred riverside ghats glowing with countless lamps during an evening ceremony, 
+                devotees gathering for the largest spiritual congregation on Earth, 
+                intricate Nawabi architecture, classical dance and music performances, 
+                vibrant markets selling traditional sweets and crafts, fertile agricultural landscapes, 
+                migrating Siberian birds over wetlands, ultra-realistic, award-winning photography, 
+                dramatic lighting, atmospheric depth, breathtaking composition, 8K, 
+                no text, no words, no maps, no logos.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
